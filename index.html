@@ -195,15 +195,7 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-5 pb-4">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div class="flex items-center gap-3.5">
-          <label class="cursor-pointer group relative w-14 h-14 rounded-2xl bg-white border-2 border-blue-100 flex items-center justify-center shadow-md shadow-blue-900/15 ring-4 ring-amber-300/40 shrink-0 overflow-hidden" title="Klik untuk muat naik logo sekolah">
-            <img id="hdrLogoImg" src="" alt="Logo Sekolah" class="hidden w-full h-full object-contain p-1" />
-            <div id="hdrLogoFallback" class="w-full h-full bg-gradient-to-br from-blue-900 to-sky-600 text-amber-300 flex items-center justify-center">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" />
-              </svg>
-            </div>
-            <input type="file" id="schoolLogoInput" accept="image/*" class="hidden" />
-          </label>
+
           <div>
             <div class="flex flex-wrap items-center gap-2">
               <h1 class="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-blue-950 leading-tight">Hab Karakter KP2027</h1>
@@ -286,9 +278,20 @@
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-extrabold uppercase tracking-wider">
                 <span>★</span><span>Kurikulum Persekolahan 2027</span>
               </span>
-              <h2 class="mt-3 font-display text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight leading-[1.12]">
-                Dashboard Pembentukan <span class="text-sky-600">Karakter</span>
-              </h2>
+              <div class="mt-3 flex items-center gap-4">
+                <label class="cursor-pointer w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white border-2 border-blue-100 flex items-center justify-center shadow-md shadow-blue-900/10 ring-4 ring-amber-300/35 shrink-0 overflow-hidden" title="Klik untuk tukar logo sekolah">
+                  <img id="hdrLogoImg" src="" alt="Logo SMK Long Ghafar 2" class="hidden w-full h-full object-contain p-1" />
+                  <div id="hdrLogoFallback" class="w-full h-full bg-gradient-to-br from-blue-900 to-sky-600 text-amber-300 flex items-center justify-center">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" />
+                    </svg>
+                  </div>
+                  <input type="file" id="schoolLogoInput" accept="image/*" class="hidden" />
+                </label>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-blue-950 tracking-tight leading-[1.12]">
+                  Dashboard Pembentukan <span class="text-sky-600">Karakter SMKLG2</span>
+                </h2>
+              </div>
               <p class="mt-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed max-w-xl">
                 “Membina Insan Berakhlak, Berilmu, Bersedia Masa Depan.” Rujukan pantas amalan harian, pemasa sesi <strong>7.30 – 7.45 pagi</strong>, dan penjanaan laporan rasmi A4 dalam satu klik.
               </p>
