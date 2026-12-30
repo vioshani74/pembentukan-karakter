@@ -1,0 +1,25 @@
+{
+  "name": "Hab Karakter KP2027 — SMK Long Ghafar 2",
+  "short_name": "Karakter KP27",
+  "description": "Dashboard & Borang Pelaporan Program Pembentukan Karakter KP2027 SMK Long Ghafar 2",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eff6ff",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
